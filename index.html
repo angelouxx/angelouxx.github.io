@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Angelou Lapad — Python Web Scraping Developer (Scrapy, Selenium, Zyte)</title>
+<meta name="description" content="Angelou Lapad, Python web scraping developer. Scrapy, Selenium, Requests, Zyte. Open to remote work.">
+<style>
+  :root {
+    --bg: #0f1115; --surface: #171a21; --border: #262b36;
+    --text: #e8eaf0; --muted: #9aa3b5; --accent: #6ea8ff;
+  }
+  @media (prefers-color-scheme: light) {
+    :root { --bg:#fafbfc; --surface:#fff; --border:#e3e6ec; --text:#14171f; --muted:#5c6575; --accent:#2563eb; }
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html { scroll-behavior: smooth; }
+  body { font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--text); }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+  nav { position: sticky; top: 0; background: color-mix(in srgb, var(--bg) 85%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); z-index: 10; }
+  nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 56px; }
+  nav .brand { font-weight: 700; color: var(--text); }
+  nav ul { list-style: none; display: flex; gap: 20px; padding: 0; }
+  nav ul a { color: var(--muted); font-size: 14px; }
+  section { padding: 72px 0 8px; }
+  h2 { font-size: 14px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin-bottom: 24px; }
+  .hero { padding-top: 96px; }
+  .hero h1 { font-size: clamp(36px, 7vw, 56px); line-height: 1.1; letter-spacing: -0.02em; }
+  .hero p { color: var(--muted); font-size: 19px; max-width: 600px; margin-top: 18px; }
+  .btns { margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn { padding: 10px 18px; border-radius: 8px; border: 1px solid var(--border); color: var(--text); font-weight: 500; }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn:hover { text-decoration: none; filter: brightness(1.1); }
+  .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 10px; transition: transform .15s, border-color .15s; }
+  .card:hover { transform: translateY(-3px); border-color: var(--accent); }
+  .card h3 { font-size: 18px; }
+  .card p { color: var(--muted); font-size: 15px; flex: 1; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag { font-size: 12px; padding: 2px 10px; border-radius: 99px; border: 1px solid var(--border); color: var(--muted); }
+  .links { display: flex; gap: 14px; font-size: 14px; }
+  .skills { display: flex; flex-wrap: wrap; gap: 8px; }
+  .skills .tag { font-size: 14px; padding: 5px 14px; color: var(--text); }
+  .job { padding-left: 18px; border-left: 2px solid var(--border); margin-bottom: 28px; }
+  .job .meta { color: var(--muted); font-size: 14px; }
+  .job h3 { font-size: 17px; }
+  footer { margin-top: 80px; padding: 32px 0; border-top: 1px solid var(--border); color: var(--muted); font-size: 14px; text-align: center; }
+  @media (max-width: 560px) { nav ul { gap: 12px; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Angelou Lapad</a>
+    <ul>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap" id="top">
+
+  <section class="hero">
+    <h1>Angelou Lapad.<br>Python web scraping developer.</h1>
+    <p>I maintain and improve Python scrapers (Scrapy, Selenium, Requests) that deliver clean, structured data from dynamic, JavaScript-heavy sites. BS Information Technology graduate based in Bukidnon, Philippines. Open to remote work.</p>
+    <div class="btns">
+      <a class="btn primary" href="#projects">See my work</a>
+      <a class="btn" href="resume.html" target="_blank">Resume</a>
+      <a class="btn" href="https://github.com/angelouxx">GitHub</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Books Scrapy Project</h3>
+        <p>Production-style Scrapy crawler: pagination and detail-page spiders, typed items, cleaning and de-duplication pipelines, AutoThrottle, retries and JSONL export.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Scrapy</span></div>
+        <div class="links"><a href="https://github.com/angelouxx/scrapy_books">Source</a></div>
+      </article>
+      <article class="card">
+        <h3>Vivino Filters Scraper</h3>
+        <p>Extracts grapes, regions, countries and wine styles from Vivino's JavaScript-heavy explore page. Expands hidden filters, then deduplicates and saves clean JSON.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Selenium</span></div>
+        <div class="links"><a href="https://github.com/angelouxx/vvino_scraper">Source</a></div>
+      </article>
+      <article class="card">
+        <h3>Google Maps Lead Scraper</h3>
+        <p>Config-driven scraper that searches Google Maps by keyword (pharmacy, supermarket, hospital, etc.) and collects business details from each listing.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Selenium</span></div>
+        <div class="links"><a href="https://github.com/angelouxx/google_maps_scraper">Source</a></div>
+      </article>
+      <article class="card">
+        <h3>HLTV Player Stats Scraper</h3>
+        <p>Collects player profiles and nested statistics from HLTV and stores them as JSON Lines with normalized snake_case keys.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">JSONL</span></div>
+        <div class="links"><a href="https://github.com/angelouxx/hltv_scraper">Source</a></div>
+      </article>
+      <article class="card">
+        <h3>Multilogin Profile Automation</h3>
+        <p>Python client for the Multilogin API: token auth with refresh and reuse, folder and profile management, and Selenium sessions on browser profiles.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">REST API</span><span class="tag">Selenium</span></div>
+        <div class="links"><a href="https://github.com/angelouxx/multilogin">Source</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="job">
+      <h3>Python Web Scraping Developer (Freelance)</h3>
+      <div class="meta">Remote, outsourced client &middot; Oct 2025 &ndash; Present</div>
+      <p>Maintained and improved a client-built Scrapy project that extracts product data (names, prices, stock, categories) from e-commerce sites, including dynamic and JavaScript-rendered pages, using Requests, Selenium and Zyte. Adapted spiders to site changes and anti-scraping measures, and delivered structured CSV and JSON datasets. Weekly runs cover around 100,000 product URLs per website.</p>
+    </div>
+    <div class="job">
+      <h3>Web Developer Intern &mdash; Quezon LGU</h3>
+      <div class="meta">Feb 2025 &ndash; May 2025</div>
+      <p>Built an internal employee management web app in Laravel (PHP): employee listing, profile management and authentication. Gathered requirements directly from government staff.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <span class="tag">Python</span><span class="tag">Scrapy</span><span class="tag">Selenium</span><span class="tag">Requests</span>
+      <span class="tag">curl_cffi / asyncio</span><span class="tag">BeautifulSoup</span><span class="tag">Zyte</span>
+      <span class="tag">Item pipelines</span><span class="tag">AutoThrottle &amp; retries</span><span class="tag">Anti-bot handling</span>
+      <span class="tag">CSV / JSON / JSONL</span><span class="tag">PHP / Laravel</span><span class="tag">Git</span><span class="tag">Flutter</span>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="job">
+      <h3>BS Information Technology &mdash; Central Mindanao University</h3>
+      <div class="meta">Graduated 2025</div>
+      <p>Capstone: CISC KIDS, a Flutter and Firebase mobile app that digitizes student reading comprehension assessments (passages, quizzes, automated scoring, progress tracking).</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Open to remote work. Email <a href="mailto:lapad.angelou.123@gmail.com">lapad.angelou.123@gmail.com</a> &middot; <a href="https://github.com/angelouxx">GitHub</a> &middot; <a href="https://www.linkedin.com/in/angelou-lapad-81a40b370">LinkedIn</a></p>
+  </section>
+
+</main>
+
+<footer>© <span id="y"></span> Angelou Lapad</footer>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
