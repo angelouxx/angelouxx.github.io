@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Angelou Lapad — Python Web Scraping Developer (Scrapy, Selenium, Zyte)</title>
 <meta name="description" content="Angelou Lapad, Python web scraping developer. Scrapy, Selenium, Requests, Zyte. Open to remote work.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Angelou Lapad — Python Web Scraping Developer">
+<meta property="og:description" content="Scrapy, Selenium, curl_cffi and Zyte. Maintains scrapers that run weekly over 100,000 product URLs per site. Open to remote work.">
+<meta property="og:url" content="https://angelouxx.github.io/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='32' y='44' font-size='34' font-family='system-ui' font-weight='700' text-anchor='middle' fill='white'%3EAL%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Angelou Lapad","jobTitle":"Python Web Scraping Developer","url":"https://angelouxx.github.io/","sameAs":["https://github.com/angelouxx","https://www.linkedin.com/in/angelou-lapad-81a40b370"],"address":{"@type":"PostalAddress","addressRegion":"Bukidnon","addressCountry":"PH"}}
+</script>
 <style>
   :root {
     --bg: #0f1115; --surface: #171a21; --border: #262b36;
@@ -47,16 +56,33 @@
   .job .meta { color: var(--muted); font-size: 14px; }
   .job h3 { font-size: 17px; }
   footer { margin-top: 80px; padding: 32px 0; border-top: 1px solid var(--border); color: var(--muted); font-size: 14px; text-align: center; }
-  @media (max-width: 560px) { nav ul { gap: 12px; } }
+  .status { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; color: var(--muted); border: 1px solid var(--border); border-radius: 99px; padding: 4px 14px; margin-bottom: 20px; }
+  .status::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #22c55e; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 16px; margin-top: 40px; }
+  .stat { border-left: 2px solid var(--accent); padding-left: 14px; }
+  .stat b { display: block; font-size: 26px; letter-spacing: -0.01em; }
+  .stat span { color: var(--muted); font-size: 14px; }
+  .how { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  .how div { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px; }
+  .how h3 { font-size: 16px; margin-bottom: 6px; }
+  .how p { color: var(--muted); font-size: 15px; }
+  .skip { position: absolute; left: -999px; top: 8px; background: var(--accent); color: #fff; padding: 8px 14px; border-radius: 8px; z-index: 20; }
+  .skip:focus { left: 8px; }
+  a:focus-visible, .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  section[id] { scroll-margin-top: 56px; }
+  @media (max-width: 560px) { nav ul { gap: 10px; } nav ul a { font-size: 13px; } nav .brand { display: none; } nav .wrap { justify-content: center; } }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .card { transition: none; } }
 </style>
 </head>
 <body>
+<a class="skip" href="#top">Skip to content</a>
 
 <nav>
   <div class="wrap">
     <a class="brand" href="#top">Angelou Lapad</a>
     <ul>
       <li><a href="#projects">Projects</a></li>
+      <li><a href="#approach">Approach</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#education">Education</a></li>
@@ -68,6 +94,7 @@
 <main class="wrap" id="top">
 
   <section class="hero">
+    <div class="status">Available for remote work, part-time or full-time</div>
     <h1>Angelou Lapad.<br>Python web scraping developer.</h1>
     <p>I maintain and improve Python scrapers (Scrapy, Selenium, Requests) that deliver clean, structured data from dynamic, JavaScript-heavy sites. BS Information Technology graduate based in Bukidnon, Philippines. Open to remote work.</p>
     <div class="btns">
@@ -75,6 +102,11 @@
       <a class="btn" href="resume.html" target="_blank">Resume</a>
       <a class="btn" href="https://github.com/angelouxx">GitHub</a>
       <a class="btn" href="#contact">Get in touch</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>14 months</b><span>maintaining production scrapers</span></div>
+      <div class="stat"><b>~100,000</b><span>product URLs per site, every week</span></div>
+      <div class="stat"><b>5</b><span>public projects on GitHub</span></div>
     </div>
   </section>
 
@@ -101,8 +133,8 @@
       </article>
       <article class="card">
         <h3>HLTV Player Stats Scraper</h3>
-        <p>Collects player profiles and nested statistics from HLTV and stores them as JSON Lines with normalized snake_case keys.</p>
-        <div class="tags"><span class="tag">Python</span><span class="tag">JSONL</span></div>
+        <p>Async scraper using curl_cffi browser impersonation. Collects player profiles and 17 stats pages per player, limits concurrency, and writes successes and failures to separate JSON Lines files so failures can be retried.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">curl_cffi</span><span class="tag">asyncio</span><span class="tag">JSONL</span></div>
         <div class="links"><a href="https://github.com/angelouxx/hltv_scraper">Source</a></div>
       </article>
       <article class="card">
@@ -111,6 +143,15 @@
         <div class="tags"><span class="tag">Python</span><span class="tag">REST API</span><span class="tag">Selenium</span></div>
         <div class="links"><a href="https://github.com/angelouxx/multilogin">Source</a></div>
       </article>
+    </div>
+  </section>
+
+  <section id="approach">
+    <h2>How I approach scraping</h2>
+    <div class="how">
+      <div><h3>Find the data source first</h3><p>Before rendering a page in a browser, I look for the JSON or GraphQL request behind it. Calling it directly is faster and breaks less often.</p></div>
+      <div><h3>Look like a real browser</h3><p>Many blocks come from the TLS fingerprint, not the headers. I use curl_cffi browser impersonation, and a real browser or Zyte only when a site requires it.</p></div>
+      <div><h3>Fail safely and resume</h3><p>Retries with backoff, failures written to a separate file, and checkpoints so a crashed run continues instead of starting over.</p></div>
     </div>
   </section>
 
@@ -136,6 +177,7 @@
       <span class="tag">Item pipelines</span><span class="tag">AutoThrottle &amp; retries</span><span class="tag">Anti-bot handling</span>
       <span class="tag">CSV / JSON / JSONL</span><span class="tag">PHP / Laravel</span><span class="tag">Git</span>
     </div>
+    <p style="color:var(--muted);font-size:15px;margin-top:18px">Currently learning: SQL and PostgreSQL.</p>
   </section>
 
   <section id="education">
